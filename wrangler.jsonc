@@ -1,0 +1,11 @@
+{
+	"name": "my-image-gen-api",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-11-12",
+	"observability": {
+		"enabled": true
+	},
+	"ai": {
+		"binding": "AI"
+	}
+}
